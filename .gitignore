@@ -1,0 +1,9 @@
+# Dependencies
+node_modules
+
+# Build output
+dist
+
+# Generated mock data
+public/mock-data.json
+
